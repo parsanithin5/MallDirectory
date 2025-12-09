@@ -1,0 +1,94 @@
+/* App.css */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.header {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.pageTitle {
+  font-size: 80px;
+  color: #0066CC; /* Dark Blue color for the page title */
+}
+
+.content {
+  text-align: center;
+}
+
+.backButton {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.mallSelection {
+  text-align: center;
+}
+
+.mallList {
+  margin-top: 20px;
+}
+
+.mallItem {
+  margin-bottom: 10px; /* Adjust margin between mall items */
+}
+
+.mallButton {
+  font-size: 3rem; /* Set font size to 3 times the default size (3 * 16px = 48px) */
+  padding: 20px; /* Adjust padding to create space around the mall button */
+  margin-bottom: 20px; /* Margin between individual stores */
+  background-color: #28a745; /* Green color for mall buttons */
+  color: #fff; /* Text color for mall buttons */
+  border: none;
+  cursor: pointer;
+  width: 64px; /* Equal width for all buttons */
+  height: 64px; /* Equal height for all buttons */
+  border-radius: 50%; /* Make buttons circular */
+}
+
+.logoutButton {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+
+/* App.css */
+
+/* Existing styles... */
+
+.storeItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #f8f9fa; /* Light gray background for store items */
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.storeName {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333; /* Dark text color for store names */
+}
+
+.storeCategory {
+  font-size: 1rem;
+  color: #666; /* Medium gray color for store categories */
+}
+
+
+
